@@ -12,10 +12,23 @@ jobs:
   update-game:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: czl9707/gh-space-shooter@v1
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          output-path: 'assets/space_shooter.gif'
-          strategy: 'random'
+          python-version: '3.12'
+      - run: pip install gh-space-shooter==2.0.5
+      - name: Play the game
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh-space-shooter ${{ github.repository_owner }} --output "$RUNNER_TEMP/game.gif" --strategy random
+      - name: Make it small so the profile loads fast
+        run: python .github/scripts/shrink_game.py "$RUNNER_TEMP/game.gif" assets/space_shooter.webp
+      - name: Save it
+        run: |
+          git add assets/space_shooter.webp
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update space shooter game"
+          for try in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

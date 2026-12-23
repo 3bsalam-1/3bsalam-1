@@ -82,4 +82,4 @@ Jan 2023 to Apr 2026. I delivered 5+ systems for food, automotive, logistics and
 
 My GitHub activity as a space shooter. It plays a new game every day.
 
-<img src="./assets/space_shooter.gif" width="100%" alt="Animated space shooter game where a ship shoots at my GitHub contribution graph.">
+<img src="./assets/space_shooter.webp" width="100%" alt="Animated space shooter game where a ship shoots at my GitHub contribution graph.">
