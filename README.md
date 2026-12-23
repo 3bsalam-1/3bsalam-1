@@ -77,3 +77,9 @@ Jan 2023 to Apr 2026. I delivered 5+ systems for food, automotive, logistics and
 
 **B.Sc. Computer Science**, Suez Canal University, 2024 (Very Good). Graduation project: [FitSync](https://github.com/3bsalam-1/FitSync), a fitness app where I built the machine learning and its FastAPI service. <br>
 **Certificates:** Getting Started with Deep Learning (NVIDIA), Supervised Machine Learning (Coursera), Python Project: pillow, tesseract and OpenCV (Coursera)
+
+## Just for fun
+
+My GitHub activity as a space shooter. It plays a new game every day.
+
+<img src="./assets/space_shooter.gif" width="100%" alt="Animated space shooter game where a ship shoots at my GitHub contribution graph.">
