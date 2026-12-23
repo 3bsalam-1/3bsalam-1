@@ -1,0 +1,12 @@
+{
+  "name": "readme-pictures",
+  "private": true,
+  "scripts": { "build": "node build.js" },
+  "dependencies": {
+    "@fontsource/hanken-grotesk": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "js-yaml": "^4.1.0",
+    "opentype.js": "2.0.2",
+    "subset-font": "2.10.0"
+  }
+}

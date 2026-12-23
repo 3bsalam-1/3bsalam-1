@@ -1,0 +1,39 @@
+# The words inside the README pictures.
+# Change them here, save (commit), and GitHub redraws the pictures in about a minute.
+# Everything else on the page is normal text: edit it in README.md.
+
+name: Ahmed Mohamed Abdulsalam
+name_on_phone:            # two short lines for small screens
+  - Ahmed Mohamed
+  - Abdulsalam
+headline: AI Engineer. I build vision, OCR and LLM systems and run them in production.
+
+# The card with your portrait. Write "Label: value". Add or remove lines freely, up to about 14 in total.
+about:
+  Role: AI Engineer
+  Now: AI Instructor at ITI
+  Before: ExGate, StintHub, freelance ML
+  Degree: B.Sc. Computer Science, 2024
+  Based in: Cairo, Egypt
+  Speaks: Arabic, English
+builds_with:
+  Language: LangChain, Ollama, Whisper
+  Vision: PyTorch, YOLOv8, SAHI, OpenCV
+  Search: Faiss, Pinecone, BGE-M3
+  Serving: FastAPI, Docker, Redis, ONNX
+  Agents: MCP servers, agent skills
+
+# The project map. Each project is a station.
+# line: llm, vision or backend. For a project on two lines, write "llm + backend" or "vision + backend".
+# The map arranges itself. To add a project, copy one line and change it.
+projects:
+  - { name: Sel3a order notes,       line: llm }
+  - { name: Mustasharuna search,     line: llm }
+  - { name: architecture-extractor,  line: llm }
+  - { name: git-safety-guardian,     line: llm }
+  - { name: JobIN AI engine,         line: llm + backend }
+  - { name: Roadmap API,             line: llm + backend }
+  - { name: Screw Detector,          line: vision + backend }
+  - { name: RobustDocOCR,            line: vision }
+  - { name: Calorie detector,        line: vision }
+  - { name: OpenWA-mini,             line: backend }

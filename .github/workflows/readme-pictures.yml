@@ -1,0 +1,30 @@
+name: README pictures
+# Redraws assets/profile when something in design/ changes.
+on:
+  push:
+    branches: [main]
+    paths: ["design/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: readme-pictures
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci --prefix design
+      - run: npm run build --prefix design
+      - name: Save the new pictures
+        run: |
+          git add assets/profile
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update README pictures"
+          for try in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
