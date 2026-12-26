@@ -3,18 +3,18 @@
      Words inside the pictures (name, card, project map): change design/edit-me.yml. GitHub redraws them for you.
      Guide: design/README.md -->
 
-<a href="https://3bsalam-1.github.io/Portfolio/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/photo-phone.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/photo-phone.svg"><img src="./assets/profile/photo.svg" width="100%" alt="Ahmed Mohamed Abdulsalam, AI Engineer. A photo of bolts and washers on a white table, each one outlined."></picture></a>
+<a href="https://ahmed-abdulsalam.is-a.dev"><picture><source media="(max-width: 600px)" srcset="./assets/profile/photo-phone.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/photo-phone.svg"><img src="./assets/profile/photo.svg" width="100%" alt="Ahmed Mohamed Abdulsalam, AI Engineer. A photo of bolts and washers on a white table, each one outlined."></picture></a>
 
 **Open to AI Engineer and Computer Vision Engineer roles, remote or on site in Egypt.**
 
 <p>
-<a href="https://3bsalam-1.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/button-portfolio-dark.svg"><img src="./assets/profile/button-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
+<a href="https://ahmed-abdulsalam.is-a.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/button-portfolio-dark.svg"><img src="./assets/profile/button-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
 <a href="https://www.linkedin.com/in/ahmed-abdulsalam1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/button-linkedin-dark.svg"><img src="./assets/profile/button-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
 <a href="mailto:3bsalam0@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/button-email-dark.svg"><img src="./assets/profile/button-email-light.svg" height="40" alt="Email"></picture></a>
 <a href="https://www.kaggle.com/ahmedmohamedab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/button-kaggle-dark.svg"><img src="./assets/profile/button-kaggle-light.svg" height="40" alt="Kaggle"></picture></a>
 </p>
 
-<a href="https://3bsalam-1.github.io/Portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile/card-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/profile/card-phone-light.svg"><source media="(min-width: 768px) and (max-width: 880px) and (prefers-color-scheme: dark)" srcset="./assets/profile/card-phone-dark.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/card-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-dark.svg"><img src="./assets/profile/card-light.svg" width="100%" alt="Profile card with my portrait, current role, degree, location, languages and main tools."></picture></a>
+<a href="https://ahmed-abdulsalam.is-a.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile/card-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/profile/card-phone-light.svg"><source media="(min-width: 768px) and (max-width: 880px) and (prefers-color-scheme: dark)" srcset="./assets/profile/card-phone-dark.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/card-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-dark.svg"><img src="./assets/profile/card-light.svg" width="100%" alt="Profile card with my portrait, current role, degree, location, languages and main tools."></picture></a>
 
 ## Model card
 
@@ -37,7 +37,7 @@
 
 ## Systems in production
 
-<a href="https://3bsalam-1.github.io/Portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile/system-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/profile/system-phone-light.svg"><source media="(min-width: 768px) and (max-width: 880px) and (prefers-color-scheme: dark)" srcset="./assets/profile/system-phone-dark.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/system-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/system-dark.svg"><img src="./assets/profile/system-light.svg" width="100%" alt="Diagram of the AI engine I built for JobIN: a FastAPI service puts jobs on a Redis queue, three workers process them with an open-source LLM, multilingual embeddings and Whisper, and results go to a Faiss index saved in MySQL."></picture></a>
+<a href="https://ahmed-abdulsalam.is-a.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile/system-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/profile/system-phone-light.svg"><source media="(min-width: 768px) and (max-width: 880px) and (prefers-color-scheme: dark)" srcset="./assets/profile/system-phone-dark.svg"><source media="(min-width: 768px) and (max-width: 880px)" srcset="./assets/profile/system-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/system-dark.svg"><img src="./assets/profile/system-light.svg" width="100%" alt="Diagram of the AI engine I built for JobIN: a FastAPI service puts jobs on a Redis queue, three workers process them with an open-source LLM, multilingual embeddings and Whisper, and results go to a Faiss index saved in MySQL."></picture></a>
 
 **JobIN AI engine:** speech, text and profiles come in through FastAPI and wait on a Redis queue. Three workers run the LLM, the embeddings and Whisper. The Faiss index is saved to MySQL.
 
